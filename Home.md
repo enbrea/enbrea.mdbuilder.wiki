@@ -21,7 +21,6 @@
 + CI/CD reports
 + Exporting structured data as Markdown
 
-
 ## Getting started
 
 Installation:
@@ -35,10 +34,10 @@ Minimal Example:
 ``` csharp
 using Enbrea.MdBuilder;
 
-var document = new MarkdownDocument();
+var mdBuilder = new MarkdownBuilder();
 
-document.AddHeading(1, "Hello Markdown");
-document.AddParagraph("This document was generated with Enbrea.MdBuilder.");
+mdBuilder.AppendHeading(1, "Hello Markdown");
+mdBuilder.AppendParagraph("This document was generated with Enbrea.MdBuilder.");
 
-string markdown = document.ToString();
+string markdown = mdBuilder.ToString();
 ```
